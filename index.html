@@ -2,10 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="revision" content="33">
+<meta name="revision" content="34">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://1996th.github.io/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://1996th.github.io/gwangan-bridge.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1774">
+<meta property="og:image:height" content="887">
+<meta property="og:image:alt" content="Illustration of Gwangan Bridge in Busan">
 <meta property="og:url" content="https://1996th.github.io/">
 <meta property="og:title" content="Taehoon Lee | Pukyong National University">
 <meta property="og:description" content="Taehoon Lee, PhD student in the Next-Generation AI Lab at Pukyong National University. Time series modeling, representation learning, and AI for decision making.">
@@ -101,10 +106,7 @@ html[lang=ko] .interests{letter-spacing:-.025em}
 .authors{margin-top:7px;font-size:.99rem}
 .venue{font-size:.933rem;color:var(--muted)}
 .venue{margin-top:2px}
-.credit{color:var(--gold-text);font-size:.9rem;font-weight:700}
-.credit.first{white-space:nowrap}
-.credit.first:after{content:"·";font-weight:400;color:#79828c;padding:0 .5em}
-.credit.shared{display:block;font-weight:400;margin:1px 0 0;line-height:1.55}
+.credit{color:var(--gold-text);font-size:.9rem;font-weight:600;margin-top:2px;line-height:1.55}
 .inline-link,.copy{color:var(--link);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:#254d6f72}
 .inline-link:hover,.copy:hover{color:var(--gold-text)}
 .paper-details,.citation{margin-top:12px}
@@ -141,6 +143,10 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.88rem;letter-spacing:
 #background dd p{margin-top:2px}
 footer{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.93rem;margin-top:58px;border-top:1px solid var(--line);padding:24px 0 40px}
 footer a{text-decoration:none}
+@media screen and (min-width:761px){
+ footer .emails{display:none}
+ footer{justify-content:flex-end;margin-top:44px;padding:18px 0 32px}
+}
 html[lang=ko] body{word-break:keep-all;line-height:1.78}
 html[lang=ko] h1,html[lang=ko] h2,html[lang=ko] h3:not([lang=en]){font-family:var(--sans);letter-spacing:-.045em}
 html[lang=ko] h3[lang=en]{word-break:normal}
@@ -168,7 +174,7 @@ h1{font-size:1.7rem}
 .identity .emails{font-size:.825rem;column-gap:9px}
 .social{gap:10px}
 nav a{padding-left:13%}
-.when{width:100%}.history dl{grid-template-columns:136px 1fr}
+.when{width:100%}.history dl{grid-template-columns:150px minmax(0,1fr)}
 dl{grid-template-columns:99px 1fr}
 .record{grid-template-columns:27% 1fr}
 }
@@ -457,7 +463,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 */
 </style>
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#about" data-ko="본문으로 이동">Skip to content</a>
 <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
 <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.57.11.79-.24.79-.55v-2.18c-3.24.69-3.91-1.37-3.91-1.37-.54-1.34-1.29-1.7-1.29-1.7-1.06-.73.08-.72.08-.72 1.18.09 1.8 1.21 1.8 1.21 1.04 1.78 2.74 1.27 3.38.98.1-.75.4-1.27.74-1.56-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.48.12-3.08 0 0 .98-.31 3.2 1.19a11.1 11.1 0 0 1 5.83 0c2.22-1.5 3.18-1.19 3.18-1.19.65 1.6.24 2.79.13 3.08.74.81 1.19 1.84 1.19 3.11 0 4.46-2.72 5.44-5.3 5.73.42.36.79 1.06.79 2.15v3.2c0 .31.21.66.8.55A11.6 11.6 0 0 0 12 .7Z"/></symbol>
@@ -506,7 +512,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <main>
 <section id="about">
   <h2 data-ko="소개">About me</h2>
-  <p data-ko="국립부경대학교 데이터공학과 석박사통합과정에 재학 중인 이태훈입니다. Next-Generation AI Lab에서 김훈희 교수님의 지도를 받고 있습니다. 학부에서는 응용수학과 컴퓨터공학을 공부했습니다.">I’m Taehoon (Ted) Lee, a PhD student in Data Engineering at Pukyong National University. I work with Prof. Hoonhee Kim in the Next-Generation AI Lab. I studied applied mathematics and computer engineering as an undergraduate.</p>
+  <p><span data-ko="국립부경대학교 데이터공학과 석박사통합과정에 재학 중인 이태훈입니다. ">I’m Taehoon (Ted) Lee, a PhD student in Data Engineering at Pukyong National University, advised by Prof. Hoonhee Kim in the </span><a href="https://sites.google.com/view/brainxai" lang="en" target="_blank" rel="noopener">Next-Generation AI Lab</a><span data-ko="에서 김훈희 교수님의 지도를 받고 있습니다. 학부에서는 응용수학과 컴퓨터공학을 공부했습니다.">. My undergraduate background is in applied mathematics and computer engineering.</span></p>
   <h3 id="research" data-ko="관심 연구 분야">Research Interests</h3>
   <ul class="interests" role="list" aria-labelledby="research">
     <li data-ko="시계열 모델링">Time Series Modeling</li>
@@ -517,9 +523,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <section id="news">
   <h2 data-ko="소식">News</h2>
   <dl>
-    <dt data-ko="2026년 12월">Dec 2026</dt><dd><span data-ko="IEEE Big Data에서 ABBO 팀의 ">I presented Team ABBO’s </span><a href="#finreason">FinReason Cup</a><span data-ko=" 연구를 발표했습니다."> work at IEEE Big Data.</span></dd>
-    <dt data-ko="2026년 8월">Aug 2026</dt><dd><span data-ko="아시아 양자정보과학 학술대회(">I co-authored a poster on a hybrid quantum–classical model for the Asian Quantum Information Science Conference (</span><a href="#aqis">AQIS 2026</a><span data-ko=")에서 발표된 양자·고전 하이브리드 모델 포스터에 공동저자로 참여했습니다.">).</span></dd>
-    <dt data-ko="2026년 7월">Jul 2026</dt><dd><span data-ko="옥스퍼드 머신러닝 여름학교 ">I attended the representation learning and generative AI track at </span><a href="#oxml">OxML</a><span data-ko="의 표현 학습 및 생성형 AI 과정에 참여했습니다.">.</span></dd>
+    <dt data-ko="2026년 12월">Dec 2026</dt><dd><span data-ko="IEEE Big Data에서 ABBO 팀의 ">Presented Team ABBO’s </span><a href="#finreason">FinReason Cup</a><span data-ko=" 연구를 발표했습니다."> work at IEEE Big Data.</span></dd>
+    <dt data-ko="2026년 8월">Aug 2026</dt><dd><span data-ko="아시아 양자정보과학 학술대회(">Co-authored a poster presented at </span><a href="#aqis">AQIS 2026</a><span data-ko=")에서 발표된 포스터에 공동저자로 참여했습니다.">.</span></dd>
+    <dt data-ko="2026년 7월">Jul 2026</dt><dd><span data-ko="옥스퍼드 머신러닝 여름학교(">Attended the Representation Learning &amp; Generative AI track at </span><a href="#oxml">OxML</a><span data-ko=")의 표현 학습 및 생성형 AI 과정에 참여했습니다.">.</span></dd>
   </dl>
 </section>
 <section id="publications">
@@ -529,7 +535,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div>
       <h3 id="title-finreason" lang="en">Verified Template Programs, Live Pair Selection, and Rule-Based XBRL Verification for the FinReason Cup 2026</h3>
       <p class="authors">Ji-In Choi, Seonggyeom Ahn, <strong>Taehoon Lee</strong></p>
-      <p class="credit shared" data-ko="저자 3인 전원 동등 기여">All three authors contributed equally.</p>
+      <p class="credit" data-ko="저자 3인 전원 동등 기여">All three authors contributed equally.</p>
       <p class="venue"><span data-ko="FinReason Cup 연구 보고서 및 발표 · ABBO 팀">FinReason Cup working notes and talk · Team ABBO</span></p>
       <div class="links"><button type="button" class="inline-link details-toggle" aria-expanded="false" aria-controls="details-finreason" aria-describedby="title-finreason" data-ko="상세 보기">Details</button><a href="https://the-finai.github.io/IEEE-bigdata-cup/task3/leaderboard/" target="_blank" rel="noopener" data-ko="과제 3 결과">Task 3 results</a><button type="button" class="inline-link cite-toggle" aria-expanded="false" aria-controls="cite-finreason" aria-describedby="title-finreason" data-ko="인용 정보">BibTeX</button></div>
       <div class="paper-details" id="details-finreason" hidden>
@@ -551,7 +557,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div>
       <h3 id="title-aqis" lang="en">Autism Spectrum Disorder Classification with Quantum Hybrid Model</h3>
       <p class="authors">Hanbeot Park, <strong>Taehoon Lee</strong>, Jeonggeun Seo, Hyoje Yang, Hoonhee Kim</p>
-      <p class="venue"><span data-ko="포스터 공동저자 · P2-129">Co-authored poster · P2-129</span></p>
+      <p class="venue"><span data-ko="포스터 P2-129">Poster P2-129</span></p>
       <div class="links"><button type="button" class="inline-link details-toggle" aria-expanded="false" aria-controls="details-aqis" aria-describedby="title-aqis" data-ko="상세 보기">Details</button><a href="https://aqis-conf.org/2026/wp-content/uploads/2026/08/AQIS_2026_poster_schedule_20260820.pdf#page=7" target="_blank" rel="noopener" data-ko="포스터 일정">Poster schedule</a><button type="button" class="inline-link cite-toggle" aria-expanded="false" aria-controls="cite-aqis" aria-describedby="title-aqis" data-ko="인용 정보">BibTeX</button></div>
       <div class="paper-details" id="details-aqis" hidden>
         <p data-ko="양자 계산과 고전 계산을 결합한 모델을 자폐 스펙트럼 장애 분류에 적용했습니다. 이 연구는 대전에서 열린 AQIS 2026에서 포스터 P2-129로 발표됐습니다.">We explored whether a model that combines quantum and classical computation could classify autism spectrum disorder. The work was presented as poster P2-129 at AQIS 2026 in Daejeon.</p><div class="links"><a href="mailto:thlee@pukyong.ac.kr?subject=Request%20for%20AQIS%202026%20poster%20P2-129" data-ko="포스터 요청">Request poster</a></div>
@@ -572,7 +578,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div>
       <h3 id="title-apaf" lang="en">Uncovering Hidden Market Patterns Across S&amp;P 500 Sectors Using Genetic Algorithm-Optimized Echo State Networks</h3>
       <p class="authors"><strong>Taehoon Lee</strong>, Hyeonsu Kim, Hoonhee Kim</p>
-      <p class="venue"><span class="credit first" data-ko="제1저자">First author</span><span data-ko="아시아태평양재무학회 국제학술대회 · 세션 2 발표">Asia-Pacific Association of Finance International Conference · Talk, Session 2</span></p>
+      <p class="credit" data-ko="제1저자">First author</p>
+      <p class="venue"><span data-ko="아시아태평양재무학회 국제학술대회 · 세션 2 발표">Asia-Pacific Association of Finance International Conference · Talk, Session 2</span></p>
       <div class="links"><button type="button" class="inline-link details-toggle" aria-expanded="false" aria-controls="details-apaf" aria-describedby="title-apaf" data-ko="상세 보기">Details</button><a href="https://t1.daumcdn.net/brunch/service/user/5jl5/file/K1InmPdb5zcyvpnclcK0x5jHyPw.pdf#page=4" target="_blank" rel="noopener" data-ko="학회 프로그램">Program</a><button type="button" class="inline-link cite-toggle" aria-expanded="false" aria-controls="cite-apaf" aria-describedby="title-apaf" data-ko="인용 정보">BibTeX</button></div>
       <div class="paper-details" id="details-apaf" hidden>
         <p data-ko="유전 알고리즘으로 S&amp;P 500 업종별 에코 상태 네트워크의 설정을 조정했습니다. 과거 구간에서 학습한 뒤 바로 다음 구간에서 평가하는 과정을 반복해 어떤 패턴이 유지되는지 살펴봤습니다.">We used a genetic algorithm to tune echo state networks for different S&amp;P 500 sectors. In walk-forward tests, we trained on earlier observations and evaluated each model on the next period to see which patterns carried over.</p><div class="links"><a href="mailto:thlee@pukyong.ac.kr?subject=Request%20for%20APAF%202025%20Session%202%20slides%20on%20echo%20state%20networks" data-ko="발표 자료 요청">Request slides</a></div>
@@ -593,7 +600,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div>
       <h3 id="title-cns" lang="en">Event-Driven Financial Decision Making via Spiking Neural Networks: Neuromorphic-Inspired Approach</h3>
       <p class="authors"><strong>Taehoon Lee</strong>, Hoonhee Kim</p>
-      <p class="venue"><span class="credit first" data-ko="제1저자">First author</span><span data-ko="계산신경과학 학술대회 · 포스터 P164">Computational Neuroscience Meeting · Poster P164</span></p>
+      <p class="credit" data-ko="제1저자">First author</p>
+      <p class="venue"><span data-ko="계산신경과학 학술대회 · 포스터 P164">Computational Neuroscience Meeting · Poster P164</span></p>
       <div class="links"><button type="button" class="inline-link details-toggle" aria-expanded="false" aria-controls="details-cns" aria-describedby="title-cns" data-ko="상세 보기">Details</button><a href="https://cns2025florence.sched.com/event/24uPY/p164-event-driven-financial-decision-making-via-spiking-neural-networks-neuromorphic-inspired-approach" target="_blank" rel="noopener" data-ko="초록">Abstract</a><a href="https://ocns.memberclicks.net/assets/CNS_Meetings/CNS2025/cns2025-schedule.pdf#page=16" target="_blank" rel="noopener" data-ko="학회 프로그램">Program</a><button type="button" class="inline-link cite-toggle" aria-expanded="false" aria-controls="cite-cns" aria-describedby="title-cns" data-ko="인용 정보">BibTeX</button></div>
       <div class="paper-details" id="details-cns" hidden>
         <p data-ko="기술적 지표를 스파이크 열로 변환하고 신경망의 반응으로 매매 여부를 판단했습니다. S&amp;P 500 구성 종목 20개의 과거 데이터로 검증한 결과, 매수 후 보유 전략보다 수익률이 높았고 변동성이 큰 구간에서 차이가 두드러졌습니다.">We encoded technical indicators as spike trains and used the network’s responses to make trading decisions. In backtests on 20 S&amp;P 500 stocks, the strategy outperformed buy-and-hold, with a wider gap during volatile periods.</p><div class="links"><a href="mailto:thlee@pukyong.ac.kr?subject=Request%20for%20CNS%202025%20poster%20P164" data-ko="포스터 요청">Request poster</a></div>
@@ -611,11 +619,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     </div>
   </article>
   <article class="record" id="cyberworlds" tabindex="-1" aria-labelledby="title-cyberworlds">
-    <div class="when"><p class="event">Cyberworlds 2024</p><span data-ko="IEEE 학술대회 논문">IEEE proceedings</span></div>
+    <div class="when"><p class="event">Cyberworlds 2024</p><span data-ko="2024년 10월 · 고후">Oct 2024 · Kofu</span></div>
     <div>
       <h3 id="title-cyberworlds" lang="en">Enhancing Word Recognition in Imagined Speech Using Non-Invasive EEG for Improved BCI Applications</h3>
       <p class="authors">Hanbeot Park, Yunjeong Cho, <strong>Taehoon Lee</strong>, Hoonhee Kim</p>
-      <p class="venue"><span data-ko="포스터 트랙 논문 · 362–363쪽">Poster track paper · pp. 362–363</span></p>
+      <p class="venue"><span data-ko="IEEE 학술대회 논문집 · 포스터 트랙 논문 · 362–363쪽">IEEE proceedings · Poster track paper · pp. 362–363</span></p>
       <div class="links"><button type="button" class="inline-link details-toggle" aria-expanded="false" aria-controls="details-cyberworlds" aria-describedby="title-cyberworlds" data-ko="상세 보기">Details</button><a href="https://doi.org/10.1109/CW64301.2024.00074" target="_blank" rel="noopener" data-ko="DOI">DOI</a><a href="https://dblp.org/db/conf/cw/cw2024.html#ParkCLK24" target="_blank" rel="noopener" data-ko="DBLP">DBLP</a><button type="button" class="inline-link cite-toggle" aria-expanded="false" aria-controls="cite-cyberworlds" aria-describedby="title-cyberworlds" data-ko="인용 정보">BibTeX</button></div>
       <div class="paper-details" id="details-cyberworlds" hidden>
         <p data-ko="소리 내어 말하지 않고 머릿속으로 발음한 단어를 구별할 수 있는지 살펴봤습니다. 두피에서 측정한 뇌파를 이용해 뇌–컴퓨터 인터페이스의 단어 인식 문제를 연구했습니다.">Can a brain–computer interface tell which word a person imagines saying? We studied word recognition using EEG signals recorded noninvasively while participants imagined speaking.</p>
@@ -634,12 +642,12 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     </div>
   </article>
   <article class="record" id="kips" tabindex="-1" aria-labelledby="title-kips">
-    <div class="when"><p class="event">KIPS ACK 2023</p><span data-ko="한국정보처리학회">KIPS proceedings</span></div>
+    <div class="when"><p class="event">KIPS ACK 2023</p><span data-ko="2023년 11월 · 부산">Nov 2023 · Busan</span></div>
     <div>
       <h3 id="title-kips" data-ko="한국 금융시장 특성에 최적화된 기술 분석 지표와 유전 알고리즘을 활용한 주식 거래 전략 개발">Optimized Technical Analysis Indicators and Genetic Algorithm-based Trading Strategies for the Korean Financial Market</h3>
-      <p class="authors"><strong data-ko="이태훈">Taehoon Lee</strong>*, <span class="byline" data-ko="박한벗*, 김훈희">Han-Beot Park*, Hoon-Hee Kim</span></p>
-      <p class="credit shared" data-ko="* 이태훈·박한벗 동등 기여">* The first two authors contributed equally.</p>
-      <p class="venue"><span data-ko="추계학술발표대회 논문 · 599–600쪽">Korea Information Processing Society · Conference paper · pp. 599–600</span></p>
+      <p class="authors"><strong data-ko="이태훈">Taehoon Lee</strong>*, <span class="byline" data-ko="박한벗*, 김훈희">Hanbeot Park*, Hoonhee Kim</span></p>
+      <p class="credit" data-ko="* 이태훈·박한벗 동등 기여">* The first two authors contributed equally.</p>
+      <p class="venue"><span data-ko="한국정보처리학회 추계학술발표대회 논문집 · 599–600쪽">KIPS proceedings · Conference paper · pp. 599–600</span></p>
       <div class="links"><button type="button" class="inline-link details-toggle" aria-expanded="false" aria-controls="details-kips" aria-describedby="title-kips" data-ko="상세 보기">Details</button><a href="https://koreascience.kr/article/CFKO202333855042874.pdf" target="_blank" rel="noopener" data-ko="논문 PDF">Paper (PDF)</a><a href="https://koreascience.kr/article/CFKO202333855042874.do" target="_blank" rel="noopener" data-ko="초록">Abstract</a><button type="button" class="inline-link cite-toggle" aria-expanded="false" aria-controls="cite-kips" aria-describedby="title-kips" data-ko="인용 정보">BibTeX</button></div>
       <div class="paper-details" id="details-kips" hidden>
         <p data-ko="한국 주식시장의 기술적 지표에 사용할 매개변수를 유전 알고리즘으로 선택했습니다. 과거 데이터로 검증한 40개 종목 중 38개에서 최적화한 전략의 수익률이 매수 후 보유 전략보다 높았습니다.">We used a genetic algorithm to select settings for technical indicators on Korean stock data. In historical tests, the optimized strategy beat buy-and-hold for 38 of the 40 stocks we evaluated.</p>
@@ -666,14 +674,15 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <dt data-ko="2024년 9월–현재">Sep 2024–Present</dt>
     <dd><strong data-ko="국립부경대학교">Pukyong National University</strong>
       <p data-ko="데이터공학과 석박사통합과정 재학 중">Integrated M.S.–Ph.D. Program in Data Engineering</p>
-      <p data-ko="Next-Generation AI Lab · 지도교수 김훈희">Next-Generation AI Lab · Advised by Prof. Hoonhee Kim</p></dd>
+      <p><a href="https://sites.google.com/view/brainxai" lang="en" target="_blank" rel="noopener">Next-Generation AI Lab</a><span data-ko=" · 지도교수 김훈희"> · Advised by Prof. Hoonhee Kim</span></p></dd>
     <dt data-ko="2024년 8월">Aug 2024</dt>
     <dd><strong data-ko="국립부경대학교">Pukyong National University</strong>
-      <p data-ko="학부 전공 · 응용수학 및 컴퓨터공학">Undergraduate Studies in Applied Mathematics and Computer Engineering</p></dd>
+      <p data-ko="응용수학 이학사">B.S. in Applied Mathematics</p>
+      <p data-ko="컴퓨터공학 복수전공">Double Major in Computer Engineering</p></dd>
   </dl>
   <h3 id="experience" data-ko="경력">Experience</h3>
   <dl>
-    <dt data-ko="현재">Present</dt>
+    <dt data-ko="2025년–현재">2025–Present</dt>
     <dd><strong><span data-ko="사내이사">Inside Director</span> · <span lang="ko" style="word-break:keep-all">주식회사 프리디시스</span></strong></dd>
     <dt data-ko="2025년 4–12월">Apr–Dec 2025</dt>
     <dd><strong data-ko="학생연구원 · 국립부경대학교 실험실 특화형 창업선도대학 사업">Student Researcher · PKNU Lab Startup Program</strong></dd>
@@ -694,7 +703,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <p data-ko="한국계산뇌과학회">Korean Society for Computational Neuroscience</p></dd>
     <dt data-ko="2024년 8월">Aug 2024</dt>
     <dd><strong data-ko="대상 · 부산 글로벌 허브도시 청년 해커톤">Grand Prize · Busan Global Hub City Young Adults Hackathon</strong>
-      <p data-ko="오레오 팀장 · 우수팀원상(개인)">Team Leader, Team Oreo · Outstanding Team Member Award</p></dd>
+      <p data-ko="오레오 팀장 · 우수팀원상(개인)">Team Oreo, Team Leader · Outstanding Team Member Award</p></dd>
   </dl>
 </section>
 <section class="history" id="training">
@@ -719,7 +728,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <a href="mailto:leetaehoon96@gmail.com"><span data-ko="개인">Personal</span> <bdi>leetaehoon96@gmail.com</bdi></a>
     <a href="mailto:thlee@pukyong.ac.kr"><span data-ko="학교">School</span> <bdi>thlee@pukyong.ac.kr</bdi></a>
   </address>
-  <a href="#about" data-ko="맨 위로">Back to top</a></footer>
+  <a href="#top" data-ko="맨 위로">Back to top</a></footer>
 </main>
 <script>
 (() => {
