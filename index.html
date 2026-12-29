@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="revision" content="36">
+<meta name="revision" content="37">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://1996th.github.io/">
 <meta property="og:type" content="website">
@@ -114,7 +114,6 @@ html[lang=ko] .interests{letter-spacing:-.025em}
 @media(max-width:395px){.author-key{font-size:.84rem;column-gap:14px;margin-bottom:17px}}
 .venue{font-size:.933rem;color:var(--muted)}
 .venue{margin-top:2px}
-.credit{color:var(--gold-text);font-size:.9rem;font-weight:600;margin-top:2px;line-height:1.55}
 .inline-link,.copy{color:var(--link);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:#254d6f72}
 .inline-link:hover,.copy:hover{color:var(--gold-text)}
 .paper-details,.citation{margin-top:12px}
@@ -122,6 +121,7 @@ html[lang=ko] .interests{letter-spacing:-.025em}
 .links{display:flex;gap:5px 18px;margin-top:7px;font-size:.94rem;flex-wrap:wrap}
 .links>*{white-space:nowrap}
 .inline-link[aria-expanded="true"]{color:var(--gold-text);text-decoration-color:currentColor}
+.paper-details p+p{margin-top:6px}
 .paper-details .links{margin-top:8px}
 .record{scroll-margin-top:12px}
 .record:focus:not(:focus-visible){outline:none}
@@ -254,7 +254,6 @@ dd{font-size:.934rem}
 .event{font-size:.94rem;color:var(--gold-text);margin-bottom:0}
 .record h3{font-size:1.087rem}
 .authors,.venue{font-size:.913rem}
-.credit{font-size:.882rem}
 .history{margin-top:38px}
 .history h2{font-size:1.54rem}
 .history dl,html[lang=ko] .history dl{display:block}
@@ -567,11 +566,13 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div class="when"><p class="event">AQIS 2026</p><span data-ko="2026년 8월 · 대전">Aug 2026 · Daejeon</span></div>
     <div>
       <h3 id="title-aqis" lang="en">Autism Spectrum Disorder Classification with Quantum Hybrid Model</h3>
-      <p class="authors"><span class="author-unit">Hanbeot Park</span>, <span class="author-unit"><strong>Taehoon Lee</strong><sup role="img" class="equal" aria-labelledby="equal">†</sup></span>, <span class="author-unit">Jeonggeun Seo<sup role="img" class="equal" aria-labelledby="equal">†</sup></span>, <span class="author-unit">Hyoje Yang<sup role="img" class="equal" aria-labelledby="equal">†</sup></span>, <span class="author-unit">Hoonhee Kim<sup role="img" class="corresponding" aria-labelledby="corresponding">*</sup></span></p>
+      <p class="authors"><span class="author-unit">Hanbeot Park</span>, <span class="author-unit"><strong>Taehoon Lee</strong></span>, <span class="author-unit">Jeonggeun Seo</span>, <span class="author-unit">Hyoje Yang</span>, <span class="author-unit">Hoonhee Kim<sup role="img" class="corresponding" aria-labelledby="corresponding">*</sup></span></p>
       <p class="venue"><span data-ko="포스터 P2-129">Poster P2-129</span></p>
       <div class="links"><button type="button" class="inline-link details-toggle" aria-expanded="false" aria-controls="details-aqis" aria-describedby="title-aqis" data-ko="상세 보기">Details</button><a href="https://aqis-conf.org/2026/wp-content/uploads/2026/08/AQIS_2026_poster_schedule_20260820.pdf#page=7" target="_blank" rel="noopener" data-ko="포스터 일정">Poster schedule</a><button type="button" class="inline-link cite-toggle" aria-expanded="false" aria-controls="cite-aqis" aria-describedby="title-aqis" data-ko="인용 정보">BibTeX</button></div>
       <div class="paper-details" id="details-aqis" hidden>
-        <p data-ko="양자 계산과 고전 계산을 결합한 모델을 자폐 스펙트럼 장애 분류에 적용했습니다. 이 연구는 대전에서 열린 AQIS 2026에서 포스터 P2-129로 발표됐습니다.">We explored whether a model that combines quantum and classical computation could classify autism spectrum disorder. The work was presented as poster P2-129 at AQIS 2026 in Daejeon.</p><div class="links"><a href="mailto:thlee@pukyong.ac.kr?subject=Request%20for%20AQIS%202026%20poster%20P2-129" data-ko="포스터 요청">Request poster</a></div>
+        <p data-ko="양자 계산과 고전 계산을 결합한 모델을 자폐 스펙트럼 장애 분류에 적용했습니다. 이 연구는 대전에서 열린 AQIS 2026에서 포스터 P2-129로 발표됐습니다.">We explored whether a model that combines quantum and classical computation could classify autism spectrum disorder. The work was presented as poster P2-129 at AQIS 2026 in Daejeon.</p>
+        <p data-ko="Taehoon Lee, Jeonggeun Seo, Hyoje Yang은 이 연구에 동등하게 기여했습니다.">Taehoon Lee, Jeonggeun Seo, and Hyoje Yang contributed equally.</p>
+        <div class="links"><a href="mailto:thlee@pukyong.ac.kr?subject=Request%20for%20AQIS%202026%20poster%20P2-129" data-ko="포스터 요청">Request poster</a></div>
       </div>
       <div class="citation" id="cite-aqis" hidden>
         <pre lang="en">@misc{park2026autism,
@@ -589,7 +590,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div>
       <h3 id="title-apaf" lang="en">Uncovering Hidden Market Patterns Across S&amp;P 500 Sectors Using Genetic Algorithm-Optimized Echo State Networks</h3>
       <p class="authors"><strong>Taehoon Lee</strong>, Hyeonsu Kim, <span class="author-unit">Hoonhee Kim<sup role="img" class="corresponding" aria-labelledby="corresponding">*</sup></span></p>
-      <p class="credit" data-ko="제1저자">First author</p>
       <p class="venue"><span data-ko="아시아태평양재무학회 국제학술대회 · 세션 2 발표">Asia-Pacific Association of Finance International Conference · Talk, Session 2</span></p>
       <div class="links"><button type="button" class="inline-link details-toggle" aria-expanded="false" aria-controls="details-apaf" aria-describedby="title-apaf" data-ko="상세 보기">Details</button><a href="https://t1.daumcdn.net/brunch/service/user/5jl5/file/K1InmPdb5zcyvpnclcK0x5jHyPw.pdf#page=4" target="_blank" rel="noopener" data-ko="학회 프로그램">Program</a><button type="button" class="inline-link cite-toggle" aria-expanded="false" aria-controls="cite-apaf" aria-describedby="title-apaf" data-ko="인용 정보">BibTeX</button></div>
       <div class="paper-details" id="details-apaf" hidden>
@@ -611,7 +611,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div>
       <h3 id="title-cns" lang="en">Event-Driven Financial Decision Making via Spiking Neural Networks: Neuromorphic-Inspired Approach</h3>
       <p class="authors"><strong>Taehoon Lee</strong>, <span class="author-unit">Hoonhee Kim<sup role="img" class="corresponding" aria-labelledby="corresponding">*</sup></span></p>
-      <p class="credit" data-ko="제1저자">First author</p>
       <p class="venue"><span data-ko="계산신경과학 학술대회 · 포스터 P164">Computational Neuroscience Meeting · Poster P164</span></p>
       <div class="links"><button type="button" class="inline-link details-toggle" aria-expanded="false" aria-controls="details-cns" aria-describedby="title-cns" data-ko="상세 보기">Details</button><a href="https://cns2025florence.sched.com/event/24uPY/p164-event-driven-financial-decision-making-via-spiking-neural-networks-neuromorphic-inspired-approach" target="_blank" rel="noopener" data-ko="초록">Abstract</a><a href="https://ocns.memberclicks.net/assets/CNS_Meetings/CNS2025/cns2025-schedule.pdf#page=16" target="_blank" rel="noopener" data-ko="학회 프로그램">Program</a><button type="button" class="inline-link cite-toggle" aria-expanded="false" aria-controls="cite-cns" aria-describedby="title-cns" data-ko="인용 정보">BibTeX</button></div>
       <div class="paper-details" id="details-cns" hidden>
