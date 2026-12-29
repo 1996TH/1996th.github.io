@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="revision" content="34">
+<meta name="revision" content="36">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://1996th.github.io/">
 <meta property="og:type" content="website">
@@ -104,6 +104,14 @@ html[lang=ko] .interests{letter-spacing:-.025em}
 .record{display:grid;grid-template-columns:26% 1fr;gap:4%;align-items:start}
 .record>div{min-width:0}
 .authors{margin-top:7px;font-size:.99rem}
+#publications h2{margin-bottom:13px}
+.author-key{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px clamp(14px,2vw,24px);margin:0 0 22px;color:var(--muted);font-size:.89rem;line-height:1.6;break-after:avoid}
+.author-key>span,.author-unit{white-space:nowrap}
+.author-key b,.authors sup{color:var(--gold-text);font-weight:600}
+.author-key b{font-size:1.05em;margin-right:.33em}
+.authors sup{margin-left:.075em;vertical-align:.38em;line-height:0;font-size:.8em}
+.authors sup.corresponding{font-size:.93em;vertical-align:.2em}
+@media(max-width:395px){.author-key{font-size:.84rem;column-gap:14px;margin-bottom:17px}}
 .venue{font-size:.933rem;color:var(--muted)}
 .venue{margin-top:2px}
 .credit{color:var(--gold-text);font-size:.9rem;font-weight:600;margin-top:2px;line-height:1.55}
@@ -512,7 +520,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <main>
 <section id="about">
   <h2 data-ko="소개">About me</h2>
-  <p><span data-ko="국립부경대학교 데이터공학과 석박사통합과정에 재학 중인 이태훈입니다. ">I’m Taehoon (Ted) Lee, a PhD student in Data Engineering at Pukyong National University, advised by Prof. Hoonhee Kim in the </span><a href="https://sites.google.com/view/brainxai" lang="en" target="_blank" rel="noopener">Next-Generation AI Lab</a><span data-ko="에서 김훈희 교수님의 지도를 받고 있습니다. 학부에서는 응용수학과 컴퓨터공학을 공부했습니다.">. My undergraduate background is in applied mathematics and computer engineering.</span></p>
+  <p><span data-ko="국립부경대학교 데이터공학과 석박사통합과정에 재학 중인 이태훈입니다. ">I’m Taehoon (Ted) Lee, a PhD student in Data Engineering at Pukyong National University, advised by Prof. Hoonhee Kim in the </span><a href="https://sites.google.com/view/nextailab" lang="en" target="_blank" rel="noopener">Next-Generation AI Lab</a><span data-ko="에서 김훈희 교수님의 지도를 받고 있습니다. 학부에서는 응용수학과 컴퓨터공학을 공부했습니다.">. My undergraduate background is in applied mathematics and computer engineering.</span></p>
   <h3 id="research" data-ko="관심 연구 분야">Research Interests</h3>
   <ul class="interests" role="list" aria-labelledby="research">
     <li data-ko="시계열 모델링">Time Series Modeling</li>
@@ -530,12 +538,15 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </section>
 <section id="publications">
   <h2 data-ko="논문과 발표">Publications &amp; Presentations</h2>
+  <p class="author-key">
+    <span><b aria-hidden="true">†</b><span id="equal" data-ko="동등 기여">Equal contribution</span></span>
+    <span><b aria-hidden="true">*</b><span id="corresponding" data-ko="교신저자">Corresponding author</span></span>
+  </p>
   <article class="record" id="finreason" tabindex="-1" aria-labelledby="title-finreason">
     <div class="when"><p class="event">IEEE Big Data 2026</p><span data-ko="2026년 12월 · 피닉스">Dec 2026 · Phoenix</span></div>
     <div>
       <h3 id="title-finreason" lang="en">Verified Template Programs, Live Pair Selection, and Rule-Based XBRL Verification for the FinReason Cup 2026</h3>
-      <p class="authors">Ji-In Choi, Seonggyeom Ahn, <strong>Taehoon Lee</strong></p>
-      <p class="credit" data-ko="저자 3인 전원 동등 기여">All three authors contributed equally.</p>
+      <p class="authors"><span class="author-unit">Ji-In Choi<sup role="img" class="equal" aria-labelledby="equal">†</sup></span>, <span class="author-unit">Seonggyeom Ahn<sup role="img" class="equal" aria-labelledby="equal">†</sup></span>, <span class="author-unit"><strong>Taehoon Lee</strong><sup role="img" class="equal" aria-labelledby="equal">†</sup></span></p>
       <p class="venue"><span data-ko="FinReason Cup 연구 보고서 및 발표 · ABBO 팀">FinReason Cup working notes and talk · Team ABBO</span></p>
       <div class="links"><button type="button" class="inline-link details-toggle" aria-expanded="false" aria-controls="details-finreason" aria-describedby="title-finreason" data-ko="상세 보기">Details</button><a href="https://the-finai.github.io/IEEE-bigdata-cup/task3/leaderboard/" target="_blank" rel="noopener" data-ko="과제 3 결과">Task 3 results</a><button type="button" class="inline-link cite-toggle" aria-expanded="false" aria-controls="cite-finreason" aria-describedby="title-finreason" data-ko="인용 정보">BibTeX</button></div>
       <div class="paper-details" id="details-finreason" hidden>
@@ -556,7 +567,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div class="when"><p class="event">AQIS 2026</p><span data-ko="2026년 8월 · 대전">Aug 2026 · Daejeon</span></div>
     <div>
       <h3 id="title-aqis" lang="en">Autism Spectrum Disorder Classification with Quantum Hybrid Model</h3>
-      <p class="authors">Hanbeot Park, <strong>Taehoon Lee</strong>, Jeonggeun Seo, Hyoje Yang, Hoonhee Kim</p>
+      <p class="authors"><span class="author-unit">Hanbeot Park</span>, <span class="author-unit"><strong>Taehoon Lee</strong><sup role="img" class="equal" aria-labelledby="equal">†</sup></span>, <span class="author-unit">Jeonggeun Seo<sup role="img" class="equal" aria-labelledby="equal">†</sup></span>, <span class="author-unit">Hyoje Yang<sup role="img" class="equal" aria-labelledby="equal">†</sup></span>, <span class="author-unit">Hoonhee Kim<sup role="img" class="corresponding" aria-labelledby="corresponding">*</sup></span></p>
       <p class="venue"><span data-ko="포스터 P2-129">Poster P2-129</span></p>
       <div class="links"><button type="button" class="inline-link details-toggle" aria-expanded="false" aria-controls="details-aqis" aria-describedby="title-aqis" data-ko="상세 보기">Details</button><a href="https://aqis-conf.org/2026/wp-content/uploads/2026/08/AQIS_2026_poster_schedule_20260820.pdf#page=7" target="_blank" rel="noopener" data-ko="포스터 일정">Poster schedule</a><button type="button" class="inline-link cite-toggle" aria-expanded="false" aria-controls="cite-aqis" aria-describedby="title-aqis" data-ko="인용 정보">BibTeX</button></div>
       <div class="paper-details" id="details-aqis" hidden>
@@ -577,7 +588,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div class="when"><p class="event">APAF 2025</p><span data-ko="2025년 7월 · 부산">Jul 2025 · Busan</span></div>
     <div>
       <h3 id="title-apaf" lang="en">Uncovering Hidden Market Patterns Across S&amp;P 500 Sectors Using Genetic Algorithm-Optimized Echo State Networks</h3>
-      <p class="authors"><strong>Taehoon Lee</strong>, Hyeonsu Kim, Hoonhee Kim</p>
+      <p class="authors"><strong>Taehoon Lee</strong>, Hyeonsu Kim, <span class="author-unit">Hoonhee Kim<sup role="img" class="corresponding" aria-labelledby="corresponding">*</sup></span></p>
       <p class="credit" data-ko="제1저자">First author</p>
       <p class="venue"><span data-ko="아시아태평양재무학회 국제학술대회 · 세션 2 발표">Asia-Pacific Association of Finance International Conference · Talk, Session 2</span></p>
       <div class="links"><button type="button" class="inline-link details-toggle" aria-expanded="false" aria-controls="details-apaf" aria-describedby="title-apaf" data-ko="상세 보기">Details</button><a href="https://t1.daumcdn.net/brunch/service/user/5jl5/file/K1InmPdb5zcyvpnclcK0x5jHyPw.pdf#page=4" target="_blank" rel="noopener" data-ko="학회 프로그램">Program</a><button type="button" class="inline-link cite-toggle" aria-expanded="false" aria-controls="cite-apaf" aria-describedby="title-apaf" data-ko="인용 정보">BibTeX</button></div>
@@ -599,7 +610,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div class="when"><p class="event">CNS*2025</p><span data-ko="2025년 7월 · 피렌체">Jul 2025 · Florence</span></div>
     <div>
       <h3 id="title-cns" lang="en">Event-Driven Financial Decision Making via Spiking Neural Networks: Neuromorphic-Inspired Approach</h3>
-      <p class="authors"><strong>Taehoon Lee</strong>, Hoonhee Kim</p>
+      <p class="authors"><strong>Taehoon Lee</strong>, <span class="author-unit">Hoonhee Kim<sup role="img" class="corresponding" aria-labelledby="corresponding">*</sup></span></p>
       <p class="credit" data-ko="제1저자">First author</p>
       <p class="venue"><span data-ko="계산신경과학 학술대회 · 포스터 P164">Computational Neuroscience Meeting · Poster P164</span></p>
       <div class="links"><button type="button" class="inline-link details-toggle" aria-expanded="false" aria-controls="details-cns" aria-describedby="title-cns" data-ko="상세 보기">Details</button><a href="https://cns2025florence.sched.com/event/24uPY/p164-event-driven-financial-decision-making-via-spiking-neural-networks-neuromorphic-inspired-approach" target="_blank" rel="noopener" data-ko="초록">Abstract</a><a href="https://ocns.memberclicks.net/assets/CNS_Meetings/CNS2025/cns2025-schedule.pdf#page=16" target="_blank" rel="noopener" data-ko="학회 프로그램">Program</a><button type="button" class="inline-link cite-toggle" aria-expanded="false" aria-controls="cite-cns" aria-describedby="title-cns" data-ko="인용 정보">BibTeX</button></div>
@@ -622,7 +633,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div class="when"><p class="event">Cyberworlds 2024</p><span data-ko="2024년 10월 · 고후">Oct 2024 · Kofu</span></div>
     <div>
       <h3 id="title-cyberworlds" lang="en">Enhancing Word Recognition in Imagined Speech Using Non-Invasive EEG for Improved BCI Applications</h3>
-      <p class="authors">Hanbeot Park, Yunjeong Cho, <strong>Taehoon Lee</strong>, Hoonhee Kim</p>
+      <p class="authors">Hanbeot Park, Yunjeong Cho, <strong>Taehoon Lee</strong>, <span class="author-unit">Hoonhee Kim<sup role="img" class="corresponding" aria-labelledby="corresponding">*</sup></span></p>
       <p class="venue"><span data-ko="IEEE 학술대회 논문집 · 포스터 트랙 논문 · 362–363쪽">IEEE proceedings · Poster track paper · pp. 362–363</span></p>
       <div class="links"><button type="button" class="inline-link details-toggle" aria-expanded="false" aria-controls="details-cyberworlds" aria-describedby="title-cyberworlds" data-ko="상세 보기">Details</button><a href="https://doi.org/10.1109/CW64301.2024.00074" target="_blank" rel="noopener" data-ko="DOI">DOI</a><a href="https://dblp.org/db/conf/cw/cw2024.html#ParkCLK24" target="_blank" rel="noopener" data-ko="DBLP">DBLP</a><button type="button" class="inline-link cite-toggle" aria-expanded="false" aria-controls="cite-cyberworlds" aria-describedby="title-cyberworlds" data-ko="인용 정보">BibTeX</button></div>
       <div class="paper-details" id="details-cyberworlds" hidden>
@@ -645,8 +656,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div class="when"><p class="event">KIPS ACK 2023</p><span data-ko="2023년 11월 · 부산">Nov 2023 · Busan</span></div>
     <div>
       <h3 id="title-kips" data-ko="한국 금융시장 특성에 최적화된 기술 분석 지표와 유전 알고리즘을 활용한 주식 거래 전략 개발">Optimized Technical Analysis Indicators and Genetic Algorithm-based Trading Strategies for the Korean Financial Market</h3>
-      <p class="authors"><strong data-ko="이태훈">Taehoon Lee</strong>*, <span class="byline" data-ko="박한벗*, 김훈희">Hanbeot Park*, Hoonhee Kim</span></p>
-      <p class="credit" data-ko="* 이태훈·박한벗 동등 기여">* The first two authors contributed equally.</p>
+      <p class="authors"><span class="author-unit"><strong data-ko="이태훈">Taehoon Lee</strong><sup role="img" class="equal" aria-labelledby="equal">†</sup></span>, <span class="author-unit"><span data-ko="박한벗">Hanbeot Park</span><sup role="img" class="equal" aria-labelledby="equal">†</sup></span>, <span class="author-unit"><span data-ko="김훈희">Hoonhee Kim</span><sup role="img" class="corresponding" aria-labelledby="corresponding">*</sup></span></p>
       <p class="venue"><span data-ko="한국정보처리학회 추계학술발표대회 논문집 · 599–600쪽">KIPS proceedings · Conference paper · pp. 599–600</span></p>
       <div class="links"><button type="button" class="inline-link details-toggle" aria-expanded="false" aria-controls="details-kips" aria-describedby="title-kips" data-ko="상세 보기">Details</button><a href="https://koreascience.kr/article/CFKO202333855042874.pdf" target="_blank" rel="noopener" data-ko="논문 PDF">Paper (PDF)</a><a href="https://koreascience.kr/article/CFKO202333855042874.do" target="_blank" rel="noopener" data-ko="초록">Abstract</a><button type="button" class="inline-link cite-toggle" aria-expanded="false" aria-controls="cite-kips" aria-describedby="title-kips" data-ko="인용 정보">BibTeX</button></div>
       <div class="paper-details" id="details-kips" hidden>
@@ -674,7 +684,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <dt data-ko="2024년 9월–현재">Sep 2024–Present</dt>
     <dd><strong data-ko="국립부경대학교">Pukyong National University</strong>
       <p data-ko="데이터공학과 석박사통합과정 재학 중">Integrated M.S.–Ph.D. Program in Data Engineering</p>
-      <p><a href="https://sites.google.com/view/brainxai" lang="en" target="_blank" rel="noopener">Next-Generation AI Lab</a><span data-ko=" · 지도교수 김훈희"> · Advised by Prof. Hoonhee Kim</span></p></dd>
+      <p><a href="https://sites.google.com/view/nextailab" lang="en" target="_blank" rel="noopener">Next-Generation AI Lab</a><span data-ko=" · 지도교수 김훈희"> · Advised by Prof. Hoonhee Kim</span></p></dd>
     <dt data-ko="2024년 8월">Aug 2024</dt>
     <dd><strong data-ko="국립부경대학교">Pukyong National University</strong>
       <p data-ko="응용수학 이학사">B.S. in Applied Mathematics</p>
@@ -747,6 +757,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   id('menu').setAttribute('aria-label',ko?'메뉴':'Menu');
   document.querySelector('nav').setAttribute('aria-label',ko?'메뉴':'Navigation');
   for(const node of labels)node.textContent=node.dataset[lang];
+  for(const mark of document.querySelectorAll('.authors sup[aria-labelledby]')){
+   mark.title=id(mark.getAttribute('aria-labelledby')).textContent;
+  }
   document.querySelectorAll('.copied').forEach(status=>status.textContent='');
  }
  id('lang').onclick=()=>{ko=!ko;language();try{localStorage.setItem('tl.language',ko?'ko':'en')}catch{}};
